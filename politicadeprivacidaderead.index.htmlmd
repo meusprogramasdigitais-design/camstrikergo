@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade - CamStrikerGo</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: #f4f6f8;
+      color: #1f2937;
+      line-height: 1.65;
+      padding: 24px 16px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 36px 32px;
+      border-radius: 12px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+    }
+    h1 {
+      font-size: 1.85rem;
+      color: #111827;
+      margin-bottom: 6px;
+    }
+    .updated {
+      font-size: 0.9rem;
+      color: #6b7280;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid #e5e7eb;
+    }
+    h2 {
+      font-size: 1.2rem;
+      color: #111827;
+      margin-top: 24px;
+      margin-bottom: 10px;
+    }
+    p {
+      margin-bottom: 12px;
+    }
+    ul {
+      margin: 8px 0 16px 22px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    .contact-box {
+      background: #f9fafb;
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+      padding: 16px;
+      margin-top: 12px;
+    }
+    a {
+      color: #2563eb;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: #6b7280;
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid #e5e7eb;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Política de Privacidade – CamStrikerGo</h1>
+    <p class="updated">Última atualização: 20 de dezembro de 2026</p>
+
+    <p>
+      Esta Política de Privacidade descreve como o aplicativo <strong>CamStrikerGo</strong>
+      coleta, utiliza e protege as informações dos usuários. Ao instalar ou utilizar o aplicativo,
+      você concorda com as práticas descritas neste documento.
+    </p>
+
+    <h2>1. Informações Coletadas e Permissões</h2>
+    <p>O CamStrikerGo pode solicitar acesso a determinados recursos do dispositivo para o seu funcionamento adequado:</p>
+    <ul>
+      <li><strong>Câmera:</strong> utilizada exclusivamente para as funcionalidades de captura/visualização do aplicativo. As imagens ou vídeos não são enviados para servidores externos sem a sua ação ou consentimento explícito.</li>
+      <li><strong>Armazenamento local:</strong> utilizado apenas quando necessário para salvar preferências ou arquivos gerados pelo próprio usuário no dispositivo.</li>
+      <li><strong>Dados de uso e diagnóstico:</strong> informações técnicas anônimas (como modelo do dispositivo e versão do Android) podem ser coletadas pelo Google Play Services para correção de erros e melhoria de estabilidade.</li>
+    </ul>
+
+    <h2>2. Uso das Informações</h2>
+    <p>As informações e permissões são usadas exclusivamente para:</p>
+    <ul>
+      <li>Fornecer e manter as funcionalidades principais do CamStrikerGo;</li>
+      <li>Melhorar o desempenho, a segurança e a experiência de uso;</li>
+      <li>Identificar e corrigir eventuais falhas técnicas.</li>
+    </ul>
+
+    <h2>3. Compartilhamento de Dados</h2>
+    <p>
+      Nós <strong>não vendemos, alugamos ou compartilhamos</strong> seus dados pessoais com terceiros
+      para fins comerciais ou publicitários. Os dados podem ser processados apenas por serviços
+      essenciais da plataforma Google Play, quando aplicável, em conformidade com as políticas do Google.
+    </p>
+
+    <h2>4. Segurança e Retenção</h2>
+    <p>
+      Adotamos boas práticas de segurança para proteger as informações tratadas pelo aplicativo.
+      Nenhum dado pessoal sensível é armazenado em servidores próprios além do estritamente necessário
+      para o funcionamento dos recursos do app.
+    </p>
+
+    <h2>5. Privacidade de Crianças</h2>
+    <p>
+      O CamStrikerGo não coleta intencionalmente informações pessoais identificáveis de menores de
+      13 anos. Caso identifique que algum dado foi fornecido indevidamente, entre em contato conosco
+      para que possamos removê-lo.
+    </p>
+
+    <h2>6. Alterações nesta Política</h2>
+    <p>
+      Podemos atualizar esta Política de Privacidade periodicamente. Quaisquer alterações serão
+      publicadas diretamente nesta página, com a data de atualização revisada no topo.
+    </p>
+
+    <h2>7. Contato</h2>
+    <div class="contact-box">
+      <p style="margin-bottom: 4px;">
+        Em caso de dúvidas, solicitações ou sugestões sobre esta Política de Privacidade, entre em contato:
+      </p>
+      <p style="margin-bottom: 0;">
+        <strong>E-mail:</strong>
+        <a href="mailto:SEU_EMAIL_DE_CONTATO@EXEMPLO.COM">SEU_EMAIL_DE_CONTATO@EXEMPLO.COM</a>
+      </p>
+    </div>
+
+    <footer>
+      &copy; 2026 CamStrikerGo. Todos os direitos reservados.
+    </footer>
+  </div>
+</body>
+</html>
