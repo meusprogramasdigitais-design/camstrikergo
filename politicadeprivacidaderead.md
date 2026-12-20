@@ -57,4 +57,4 @@ Esta Política de Privacidade pode ser atualizada caso novas funcionalidades sej
 ## 8. Contato
 Se você tiver dúvidas sobre esta Política de Privacidade ou sobre o funcionamento do aplicativo, entre em contato pelo e-mail:
 
-- **E-mail:** `[SEU_EMAIL_DE_CONTATO@EXEMPLO.COM]`
+- **E-mail:** `[meusprogramasdigitais@gmail.com]`
